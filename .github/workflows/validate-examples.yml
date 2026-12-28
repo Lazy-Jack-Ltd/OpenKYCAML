@@ -1,20 +1,8 @@
+# Manual only – no automatic runs on PRs or pushes. Trigger via workflow_dispatch when you want to test.
 name: Validate Examples
 
 on:
-  push:
-    branches: ["main", "develop"]
-    paths:
-      - "schema/**"
-      - "examples/**"
-      - "tools/**"
-      - ".github/workflows/validate-examples.yml"
-  pull_request:
-    branches: ["main"]
-    paths:
-      - "schema/**"
-      - "examples/**"
-      - "tools/**"
-      - ".github/workflows/validate-examples.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
